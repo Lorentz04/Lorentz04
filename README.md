@@ -53,11 +53,11 @@ I design network architectures around the physics of the problem: custom LSTM an
 
 | Area | Topics |
 |---|---|
-| **Control** | H∞ and LPV control, predictive, optimal, adaptive and sliding-mode control |
+| **Control** | H∞ and LPV control, predictive, optimal and nonlinear control |
 | **Machine learning** | Custom LSTM and causal convolutional networks, residual reinforcement learning |
 | **Robotics** | Kinematics and dynamics, motion planning, state estimation, multi-robot simulation, human-robot interaction |
 | **Nuclear fusion** | Plasma shape control, plasma-circuit models, eddy-current estimation |
-| **Mathematics** | Dynamical systems, stability theory, convex optimization, proofs, Lean |
+| **Mathematics** | Dynamical systems, nonlinear systems, stability theory, convex optimization, proofs, Lean |
 | **Embedded** | Real-time C/C++, RTOS, STM32 |
 
 ## Tools
