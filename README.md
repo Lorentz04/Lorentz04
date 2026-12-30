@@ -1,57 +1,86 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Lorenzo Di Palma</h1>
+<img src="assets/banner.gif" alt="Lorenzo Di Palma, written in pixel letters over an animated pixel art room at night: someone in a red hoodie and headphones sleeps on the desk until the light of a satellite passing behind the blinds disturbs them and they lift their head, next to BB-8, a switched-off Pepper and a tokamak poster" width="100%" />
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<h3 align="center">I stop things from falling, spinning and exploding. In that order.</h3>
 
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+<p align="center">I design control systems for fusion plasmas, aircraft, robots and shepherd satellites for active debris removal.<br>Master's student in Automation and Robotics Engineering at the University of Naples Federico II.</p>
 
-## 📊 GitHub Stats & Trophies
+## Current projects
+
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lorentz04"><img src="https://www.gitskins.com/api/section/stats?username=lorentz04&theme=github-dark&mode=dark" alt="lorentz04's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=lorentz04&theme=nightowl&hide_border=true&cache_seconds=86400" alt="lorentz04's GitHub Streak" width="49%" />
+  <img src="assets/project-argo.svg" alt="ARGO, in progress: control of four shepherd satellites for active debris removal. They slow down tumbling debris with ion beams, so that a fifth spacecraft can capture it. ROS 2, Gazebo, C++, LiDAR, Kalman filters." width="49%" />
+  <img src="assets/project-kapitza.svg" alt="Kapitza theory, in progress: extending Kapitza's result to infinite-dimensional systems, and controlling them in feedback. Paper in preparation." width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=lorentz04&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="assets/project-boeing.svg" alt="Boeing 747, in progress: autopilot and robust control of a large airliner in cruise, tested on a nonlinear model and flown in Unreal Engine. MATLAB, Simulink, LPV H-infinity." width="49%" />
+  <img src="assets/project-antigone.svg" alt="ANTIGONE, in progress: a Pepper robot guides a person with a visual impairment and asks the people around when its cameras are not enough. Python, YOLO pose, PyBullet." width="49%" />
 </p>
+
+<details>
+<summary><b>More about these projects</b></summary>
+<br>
+
+- **ARGO.** Control of a team of shepherd satellites for active debris removal (ADR). Four shepherds fly around the debris and slow its rotation with ion beams, then a fifth spacecraft captures it. They observe it with LiDAR, map its surface and estimate its motion with ICP and Kalman filters, without markers. In two full simulated missions the debris slowed from 8°/s to about 0.2°/s before capture. The next step is to remove the exact positions the satellites still receive from the simulator.
+- **Kapitza theory.** Kapitza showed that an inverted pendulum can stand upright if its pivot vibrates fast enough. I work on the infinite-dimensional extension of that result and on the feedback control of this class of systems. A paper is in preparation.
+- **Boeing 747.** A nonlinear model in cruise at 40,000 ft and Mach 0.9, with nested autopilot loops. I compare an LQI controller with Kalman filtering, a fixed H∞ controller and an LPV-H∞ controller scheduled on the aircraft's mass.
+- **ANTIGONE.** Named after the daughter who guided the blind Oedipus. When the robot cannot tell whether people are queuing, it asks them. Developed with Francesco Maria Sgambati; it works in simulation, and tests on the real Pepper are next.
+
+</details>
+
+## Neural networks for fusion
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=lorentz04&theme=github-dark&mode=dark" alt="Lorenzo Di Palma's GitHub Trophies" />
+  <img src="assets/thesis.svg" alt="Eddy currents, my bachelor's thesis: custom neural networks that estimate the currents induced in the metal around a tokamak plasma. Signals go through causal convolutions, then LSTM cells, and come out as currents." width="100%" />
 </p>
+
+I design network architectures around the physics of the problem: custom LSTM and causal convolutional models for my thesis, and a residual policy trained with reinforcement learning for Rolly.
+
+## Completed projects
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=lorentz04&theme=github-dark&mode=dark" alt="lorentz04's Activity Graph" />
+  <img src="assets/project-rolly.svg" alt="Rolly, completed: a ball-shaped robot chases a moving target and avoids obstacles, with an MPCC and Residual Reinforcement Learning. Python, C++, PyTorch." width="49%" />
+  <img src="assets/project-tokamak.svg" alt="Plasma shape, completed: robust control that keeps the plasma of the DTT tokamak in shape while its profiles change. MATLAB, LPV H-infinity." width="49%" />
 </p>
 
-## 🛠️ Languages & Tools
+<p align="center">
+  <img src="assets/project-uptoyou.svg" alt="Up To You, completed: a two-player co-op platformer where each hero has its own gravity, with real-time network play and physics written from scratch. Angular, TypeScript, Node.js, Socket.IO." width="49%" />
+  <img src="assets/project-arm.svg" alt="3R robot arm, completed: inverse kinematics and trajectory tracking for a 3-joint arm, comparing three controllers under a 1 kg load. MATLAB." width="49%" />
+</p>
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+*Up To You* is inspired by *ibb & obb* and was built for the Computer Networks exam, without a game engine.
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+## Expertise
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+| Area | Topics |
+|---|---|
+| **Control** | H∞ and LPV control, predictive, optimal, adaptive and sliding-mode control |
+| **Machine learning** | Custom LSTM and causal convolutional networks, residual reinforcement learning |
+| **Robotics** | Kinematics and dynamics, motion planning, state estimation, multi-robot simulation, human-robot interaction |
+| **Nuclear fusion** | Plasma shape control, plasma-circuit models, eddy-current estimation |
+| **Mathematics** | Dynamical systems, stability theory, convex optimization, proofs, Lean |
+| **Embedded** | Real-time C/C++, RTOS, STM32 |
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+## Tools
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="MATLAB" title="MATLAB" width="44" height="44" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="44" height="44" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="44" height="44" />&nbsp;
+  <img src="https://cdn.simpleicons.org/ros/3A7EBF" alt="ROS 2" title="ROS 2" width="44" height="44" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="44" height="44" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" title="TensorFlow" width="44" height="44" />&nbsp;
+  <a href="https://lean-lang.org"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logo-lean-black.svg" /><img src="assets/logo-lean-white.svg" alt="Lean" title="Lean" height="44" /></picture></a>&nbsp;
+  <a href="https://www.overleaf.com"><img src="assets/logo-overleaf.svg" alt="Overleaf" title="Overleaf" height="44" /></a>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="44" height="44" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="44" height="44" />&nbsp;
+</p>
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">Simulink · Gazebo · PyBullet · Unreal Engine · YALMIP · Docker · LaTeX<br>TypeScript · Angular · Node.js · JavaScript · Java · HTML · CSS</p>
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+## Education
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=lorentz04&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=lorentz04&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=lorentz04&theme=github-dark&mode=dark" />
-</picture>
+- **MSc in Automation and Robotics Engineering**, University of Naples Federico II, in progress
+- **Advanced Course on Plasma Control & CODAC**, joint PhD program in Fusion Science and Engineering, Universities of Padua and Naples Federico II, 2026
+- **BSc in Automation Engineering**, 110/110 cum laude
 
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Lorenzo Di Palma · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lorentz04">GitSkins</a></sub></p>
+<p align="center"><sub>Banner modelled in Blender and rendered as pixel art with Python. Layout started from a <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">GitSkins template</a> by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a>.</sub></p>
