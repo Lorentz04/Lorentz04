@@ -69,8 +69,8 @@ I design network architectures around the physics of the problem: custom LSTM an
   <img src="https://cdn.simpleicons.org/ros/3A7EBF" alt="ROS 2" title="ROS 2" width="44" height="44" />&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="44" height="44" />&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" title="TensorFlow" width="44" height="44" />&nbsp;
-  <a href="https://lean-lang.org"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logo-lean-black.svg" /><img src="assets/logo-lean-white.svg" alt="Lean" title="Lean" height="44" /></picture></a>&nbsp;
-  <a href="https://www.overleaf.com"><img src="assets/logo-overleaf.svg" alt="Overleaf" title="Overleaf" height="44" /></a>&nbsp;
+  <img src="https://raw.githubusercontent.com/Lorentz04/Lorentz04/main/assets/icon-lean.svg" alt="Lean" title="Lean" width="44" height="44" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lorentz04/Lorentz04/main/assets/icon-overleaf.svg" alt="Overleaf" title="Overleaf" width="44" height="44" />&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="44" height="44" />&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="44" height="44" />&nbsp;
 </p>
