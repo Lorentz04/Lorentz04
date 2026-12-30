@@ -80,7 +80,7 @@ I design network architectures around the physics of the problem: custom LSTM an
 ## Education
 
 - **MSc in Automation and Robotics Engineering**, University of Naples Federico II, in progress
-- **Advanced Course on Plasma Control & CODAC**, joint PhD program in Fusion Science and Engineering, Universities of Padua and Naples Federico II, 2026
+- **Advanced Course on Plasma Control & CODAC**, joint PhD program in Fusion Science and Engineering, Universities of Padua and Naples Federico II, May 2026
 - **BSc in Automation Engineering**, 110/110 cum laude
 
 <p align="center"><sub>Banner modelled in Blender and rendered as pixel art with Python. Layout started from a <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">GitSkins template</a> by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a>.</sub></p>
